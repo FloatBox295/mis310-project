@@ -130,6 +130,11 @@ footer {
     gap: 30px
 }
 
+#second {
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    gap: 30px
+}
 
 @media (max-width: 940px) {
     main {
