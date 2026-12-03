@@ -150,15 +150,15 @@ main img {
 }
 
 header {
-color: pink;
-border: solid 1px black;
-padding: 5px;
-margin: 5px;
-width: fit-content;
+    color: #702963;
+    border: solid 1px #702963;
+    padding: 5px;
+    margin: 5px;
+    width: fit-content;
 }
 
 .name {
-    color: red;
+    color: #B22234;
 }
 
 .foot {
