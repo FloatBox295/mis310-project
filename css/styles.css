@@ -62,12 +62,12 @@ p {
 }
 
 #Contact {
-    color: rgb(255, 0, 43);
-    border: solid 1px rgb(0, 0, 0);
+    color: #9F1239;
+    border: solid 1px rgb(#4C0519);
     padding: 5px;
     margin: 5px;
     width: fit-content;
-    background-color: pink;
+    background-color: #FFF1F2;
 }
 
 nav ul {
