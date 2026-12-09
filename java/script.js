@@ -31,4 +31,16 @@ images.forEach(image => {
         infoBox.classList.remove('more2');
     });
 });
+const captureSound = document.getElementById("captureSound");
+
+if (captureSound) {
+    const playImages = document.querySelectorAll(".image1");
+
+    playImages.forEach(image => {
+        image.addEventListener("click", function () {
+            captureSound.currentTime = 0;
+            captureSound.play();
+        });
+    });
+}
 ;
